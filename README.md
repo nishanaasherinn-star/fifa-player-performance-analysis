@@ -5,6 +5,10 @@
 
 An interactive **Power BI dashboard** analysing football player performance across competitions, covering attacking output, match ratings, discipline and physical workload.
 
+## 🎬 Dashboard Demo
+
+![Dashboard Demo](screenshots/dashboard-demo.gif)
+
 ## 🎯 Objectives
 
 - Identify the top goal contributors
@@ -17,9 +21,26 @@ An interactive **Power BI dashboard** analysing football player performance acro
 | Page | Highlights |
 |---|---|
 | **Executive Summary** | Key KPIs, goals and assists by competition, rating status, top 10 goal contributors |
-| **Player Deep Analysis** | Player profile, goal rank, ratings, shooting accuracy, pass accuracy, cards |
+| **Player Deep Analysis** | Two bookmark views: Attacking & Performance, and Discipline & Physicality |
 | **Discipline & Physicality** | Fouls, tackles, cards, distance covered, workload, injury status |
 | **Details** | Player-level table with conditional formatting |
+
+## 📸 Dashboard Preview
+
+### 1. Executive Summary
+![Executive Summary](screenshots/executive-summary.png)
+
+### 2. Player Deep Analysis: Attacking & Performance
+![Player Attacking and Performance](screenshots/player-attacking-performance.png)
+
+### 3. Player Deep Analysis: Discipline & Physicality
+![Player Discipline and Physicality](screenshots/player-discipline-physicality.png)
+
+### 4. Discipline & Physicality
+![Discipline and Physicality](screenshots/discipline-physicality.png)
+
+### 5. Player Details
+![Player Details](screenshots/player-details.png)
 
 ## 🗂️ Data Model
 
@@ -40,12 +61,6 @@ An interactive **Power BI dashboard** analysing football player performance acro
 ## 🛠️ Tools
 
 Power BI Desktop · DAX · Data Modeling · Data Visualisation
-
-## 📸 Dashboard Preview
-
-![Executive Summary](screenshots/executive-summary.png)
-![Player Deep Analysis](screenshots/player-deep-analysis.png)
-![Discipline and Physicality](screenshots/discipline-physicality.png)
 
 ## 🚀 How to Use
 
